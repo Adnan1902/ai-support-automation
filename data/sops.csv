@@ -1,0 +1,4 @@
+SOP_ID,Type,Keywords,Resolution_Template
+SOP-001,Loan Status,"loan, status, application","Checked API for User ID {ID}. Current Status: {STATUS}."
+SOP-002,Order Delivery,"delivery, shipping, arrive, order","Checked Order ID {ID}. Estimated delivery for pincode {PIN} is {DATE}."
+SOP-003,Password Reset,"login, password, credential","Please clear cache and try again. If issue persists, trigger a secure reset link."

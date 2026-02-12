@@ -1,0 +1,6 @@
+Ticket_ID,Description
+TKT-101,"Hi, I applied for a personal loan last week. My User ID is UID-4599. Can you tell me if it's approved?"
+TKT-102,"The production api /v1/payments is throwing 500 errors intermittently. Logs show a timeout exception. Needs urgent look."
+TKT-103,"Hello, I ordered a monitor (Order ID: ORD-9921) 5 days ago. When will it arrive? My pin code is 500081."
+TKT-104,"It would be nice if we could export the reports in dark mode. Just a suggestion."
+TKT-105,"I can't log in to the portal. It keeps saying 'Invalid Credentials' even though I just reset my password. User: johndoe."
